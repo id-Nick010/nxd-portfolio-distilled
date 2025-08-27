@@ -1,0 +1,11 @@
+
+/* grey section divider */
+.section-div {
+    border: none;
+    height: 15px;
+    width: 50%;
+    margin-inline: auto;
+
+    border-radius: 20px;
+    background-color: var(--color-third);
+}
