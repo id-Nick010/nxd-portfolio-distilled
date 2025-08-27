@@ -95,27 +95,44 @@
       </header>
       <main class="tab-container">
         <nav class="tab-nav">
-          <button class="tab-link">frontend</button>
-          <button class="tab-link">backend</button>
-          <button class="tab-link">tools</button>
+          <button class="tab-link active" data-tab="front-tab">frontend</button>
+          <button class="tab-link" data-tab="back-tab">backend</button>
+          <button class="tab-link" data-tab="tools-tab">tools</button>
         </nav>
-        <section class="tab-content">
-          <ol class="skills-container">
-            <li class="skill-item">
-              <div><img src="" alt="" /></div>
+        <div class="tab-panels">
+          <section class="tab-content active" id="front-tab">
+            <ol class="skills-container">
+              <li class="skill-item">
+                <div><img src="assets/icons/loading-icon.svg" alt="" width="50"/></div>
+                <p>Front Item</p>
+              </li>
+              <li class="skill-item">
+                <div><img src="assets/icons/loading-icon.svg" alt="" width="50"/></div>
               <p>Front Item</p>
             </li>
             <li class="skill-item">
-              <div><img src="" alt="" /></div>
+              <div><img src="assets/icons/loading-icon.svg" alt="" width="50"/></div>
               <p>Front Item</p>
             </li>
             <li class="skill-item">
-              <div><img src="" alt="" /></div>
+              <div><img src="assets/icons/loading-icon.svg" alt="" width="50"/></div>
+              <p>Front Item</p>
+            </li>
+            <li class="skill-item">
+              <div><img src="assets/icons/loading-icon.svg" alt="" width="50"/></div>
+              <p>Front Item</p>
+            </li>
+            <li class="skill-item">
+              <div><img src="assets/icons/loading-icon.svg" alt="" width="50"/></div>
+              <p>Front Item</p>
+            </li>
+            <li class="skill-item">
+              <div><img src="assets/icons/loading-icon.svg" alt="" width="50"/></div>
               <p>Front Item</p>
             </li>
           </ol>
         </section>
-        <section class="tab-content">
+        <section class="tab-content" id="back-tab">
           <ol class="skills-container">
             <li class="skill-item">
               <div><img src="" alt="" /></div>
@@ -131,7 +148,7 @@
             </li>
           </ol>
         </section>
-        <section class="tab-content">
+        <section class="tab-content" id="tools-tab">
           <ol class="skills-container">
             <li class="skill-item">
               <div><img src="" alt="" /></div>
@@ -147,6 +164,7 @@
             </li>
           </ol>
         </section>
+        </div>
       </main>
     </section>
 

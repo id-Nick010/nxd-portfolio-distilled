@@ -47,6 +47,15 @@ button, .btn {
     transition: var(--transition);
     cursor:pointer;
     font-weight: 600;
+    background:none;
+    border: none;
+    font: var(--font-main);
+}
+
+button:hover {
+    box-shadow: inset 0 -5px 0 var(--color-third);
+
+    /* border-bottom: 5px solid var(--color-third); */
 }
 
 
