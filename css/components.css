@@ -20,19 +20,19 @@
     justify-content: space-between;
     align-items: center;
     padding: 1dvh 3%;
-    min-height: 5dvh;
+    min-height: 1vh;
     width:100%;
     background: var(--color-second);
 }
 
 .nav-bar .logo h4 {
-    font-size: 4rem;
-    letter-spacing:-10px;
+    font-size: 2rem;
+    letter-spacing:-.3rem;
     font-weight: 800;
 }
 
 .burger {
-  font-size: 4rem;
+  font-size: 2rem;
   background: none;
   border: none;
   color: var(--color-primary);
@@ -73,8 +73,9 @@
     margin-block:5%;
 }
 .section-headers h2{
-    font-size: 5rem;
+    font-size: 3rem;
 }
 .section-headers img{
-    width: 5rem;
+    width: 3rem;
 }
+
